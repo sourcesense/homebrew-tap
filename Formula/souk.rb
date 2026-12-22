@@ -5,21 +5,21 @@
 class Souk < Formula
   desc "AI resource manager for Claude Code projects"
   homepage "https://github.com/sourcesense/souk"
-  version "2.1.0"
+  version "3.0.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/sourcesense/souk/releases/download/v2.1.0/souk_2.1.0_darwin_amd64.tar.gz"
-      sha256 "de3d8a434052f77be71fc88645c0a2631d7737849824d177de58c0767b79025f"
+      url "https://github.com/sourcesense/souk/releases/download/v3.0.0/souk_3.0.0_darwin_amd64.tar.gz"
+      sha256 "6c99c224799e7fca5123a8dc4eaff4d55611b2f10567564109e8d72013694d4f"
 
       define_method(:install) do
         bin.install "souk"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/sourcesense/souk/releases/download/v2.1.0/souk_2.1.0_darwin_arm64.tar.gz"
-      sha256 "3b4cd07c3cd551e3c7d3a68f26df8069df37627f3d85291d73d80c757e987d80"
+      url "https://github.com/sourcesense/souk/releases/download/v3.0.0/souk_3.0.0_darwin_arm64.tar.gz"
+      sha256 "3ed945acbc09f09dbeca217e655c4ab50737db5cd6ad360bb1aeb0891c6c2a2e"
 
       define_method(:install) do
         bin.install "souk"
@@ -29,15 +29,15 @@ class Souk < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sourcesense/souk/releases/download/v2.1.0/souk_2.1.0_linux_amd64.tar.gz"
-      sha256 "34a026a2657ff5bea429998e3958192e4d01c7e26218fdb7385e97adec266fb7"
+      url "https://github.com/sourcesense/souk/releases/download/v3.0.0/souk_3.0.0_linux_amd64.tar.gz"
+      sha256 "4d5541d1b5d39f7f266b2d3025696e4c430bd0e5a83764344c86386f51f06f33"
       define_method(:install) do
         bin.install "souk"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sourcesense/souk/releases/download/v2.1.0/souk_2.1.0_linux_arm64.tar.gz"
-      sha256 "fca25b19a6a3f3dc04b0d724bdf0b3c1adbc9610171795cb0a1a34fd9bbf60bf"
+      url "https://github.com/sourcesense/souk/releases/download/v3.0.0/souk_3.0.0_linux_arm64.tar.gz"
+      sha256 "020bbde3a0d10d72ae21cc56567af140318660855a491d67ecbaf4a0d55fecbf"
       define_method(:install) do
         bin.install "souk"
       end
